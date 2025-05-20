@@ -1,5 +1,3 @@
-
-
 # Inleiding tot Docker 1.0
 
 
@@ -7,7 +5,7 @@
 # Instalatie instructies 2.0
 In deze instructiegids vindt je de volledige instructies voor het installeren van Docker.
 Veel succes!
-### Stap 2.1
+## Stap 2.1
 Installeer Docker Dekstop via deze link: https://www.docker.com/products/docker-desktop/.
 
 Druk op de rood omleinde knop kies de juiste versie en Download Docker Desktop.
