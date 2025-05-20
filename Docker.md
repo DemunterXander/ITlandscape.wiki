@@ -1,10 +1,10 @@
-# Documentatie Docker
-
-## Inleiding tot Docker 1.0
 
 
+# Inleiding tot Docker 1.0
 
-## Instalatie instructies 2.0
+
+
+# Instalatie instructies 2.0
 In deze instructiegids vindt je de volledige instructies voor het installeren van Docker.
 Veel succes!
 ### Stap 2.1
@@ -13,12 +13,12 @@ Installeer Docker Dekstop via deze link: https://www.docker.com/products/docker-
 Druk op de rood omleinde knop kies de juiste versie en Download Docker Desktop.
 ![Downloadpagina](https://github.com/user-attachments/assets/4688fb06-bef6-4cc9-b818-cd603427470d)
 
-### Stap 2.2
+## Stap 2.2
 Nadat Docker geinstalleerd is mag je het openen.
 
 ![image](https://github.com/user-attachments/assets/fa445e91-da73-4030-ba1e-2c9762742a79)
 
-### Stap 2.3
+## Stap 2.3
 Klik op ok
 ![image](https://github.com/user-attachments/assets/ead6e99d-af73-4638-8041-1c604da7bcb8)
 
@@ -28,26 +28,26 @@ En wacht tot Docker geinstalleerd is, dit kan een tijdje duren.
 Na het installeren druk je op close.
 ![image](https://github.com/user-attachments/assets/f9da923a-7393-45c5-ac9d-5c12af1e4a25)
 
-### Stap 2.4
+## Stap 2.4
 Zoek naar de app Docker Desktop en open het.
 ![image](https://github.com/user-attachments/assets/d9136f87-ab39-4733-948e-4342d6078282)
 
-### Stap 2.5
+## Stap 2.5
 
 Accepteer de gebruikersvoorwaarden
 ![image](https://github.com/user-attachments/assets/04c77d50-9ee5-4e11-96b9-afe90c7a07ba)
 
-### Stap 2.6
+## Stap 2.6
 
 Log in of maak een account aan.
 ![image](https://github.com/user-attachments/assets/1da9526c-5dbe-4d63-9a6a-41f0185822ca)
 
-### Stap 2.7
+## Stap 2.7
 
 Beantwoord de vragenlijst en ga verder.
 ![image](https://github.com/user-attachments/assets/ffbae281-ef69-4221-9111-00c08a161f0b)
 
-### Stap 2.8 
+## Stap 2.8 
 
 Proficiat! U heeft Docker succesvol geinstalleerd
 ![image](https://github.com/user-attachments/assets/5e2860ff-f30c-43c1-b000-b07792debe72)
