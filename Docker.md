@@ -1,6 +1,11 @@
 # Inleiding tot Docker 1.0
+## 1.1 Wat is Docker.
+Docker is een open-source platform voor het ontwikkelen van applicaties in een sandbox. Zijn lichtgewicht gevirtualiseerde omgevingen zijn ook bekend als containers.
+Docker zorgt ervoor dat ontwikkelaars hun software lokaal of op een server kunnen maken.
+Docker heeft ervoor gezorgd dat containers gestandialiseerd zijn.
 
-
+## 1.2 Hoe werkt Docker
+Docker werkt met containers
 
 # Instalatie instructies 2.0
 In deze instructiegids vindt je de volledige instructies voor het installeren van Docker.
