@@ -64,3 +64,35 @@ Proficiat! U heeft Docker succesvol geinstalleerd
 
 
 
+
+# Basiscommando's Docker
+
+## docker --version
+Dit commando geeft de geinstalleerde versie die je op dat moment hebt.
+![image](https://github.com/user-attachments/assets/b51358f6-b755-41b3-952d-470f29aadd35)
+
+## docker info
+Laat je alles zien over de installatie van Docker.
+
+![image](https://github.com/user-attachments/assets/068bf5e8-ff5b-4a23-aa8d-01cace1c931d)
+
+## docker help
+Toont ale de beschikbare commando's die je kan gebruiken.
+
+![image](https://github.com/user-attachments/assets/9f9a9efb-4c23-4c94-92b1-c9801b9a6505)
+
+## docker pull nginx        
+download een image voor op de webserver 
+
+![image](https://github.com/user-attachments/assets/a1066a09-d7ff-45e2-9848-48501dcb8b44)
+
+## docker run -d -p 8080:80 nginx
+Maakt een nieuwe docker container aan. Zie 2de foto
+![image](https://github.com/user-attachments/assets/e327fd3d-c4b1-4149-8324-080f7abcacd6)
+![image](https://github.com/user-attachments/assets/41b7930b-a2e6-48b5-a520-aa63abeb8d36)
+
+
+
+
+
+
