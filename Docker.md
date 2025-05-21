@@ -87,9 +87,23 @@ download een image voor op de webserver
 ![image](https://github.com/user-attachments/assets/a1066a09-d7ff-45e2-9848-48501dcb8b44)
 
 ## docker run -d -p 8080:80 nginx
-Maakt een nieuwe docker container aan. Zie 2de foto
+Maakt een nieuwe docker container aan. 
 ![image](https://github.com/user-attachments/assets/e327fd3d-c4b1-4149-8324-080f7abcacd6)
+Hier zie je de container die je aangemaakt hebt.
 ![image](https://github.com/user-attachments/assets/41b7930b-a2e6-48b5-a520-aa63abeb8d36)
+
+## Docker ps
+Met dit commando kun je zien welke containers er draaien in jouw docker 
+
+![image](https://github.com/user-attachments/assets/06bf5708-1de6-4c86-b807-65c99967f760)
+
+
+## Docker ps -a
+Laat alle containers zien ook degene die niet actief zijn
+
+![image](https://github.com/user-attachments/assets/1745c0e3-b122-47bb-a8aa-f6359315487f)
+
+
 
 
 
