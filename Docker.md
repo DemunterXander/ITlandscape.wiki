@@ -9,9 +9,9 @@ Docker werkt met containers deze hebben herbruikbare dependencies en meer. Vervo
 
 ## 1.3 Waarom wordt Docker gebruikt?
 Docker wordt gebruikt om aplicaties te maken, en aan te passen ook kan je Docker gebruiken voor het gebruiken van draagbare en lichtgewicht containers. 
-Docker is ook bekend voor zijn containers ze bestaan al 10 jaar maar Docker heeft het industriestandaart ervan gecreerd. Docker containers zijn ook heel makkelijk in gebruik waardoor veel mensen ze graag gebruiken.
-Veiligheid speelt ook een grote rol in waarom Docker veel gebruikt wordt, zo worden aplicaties automatish geisoleerd.
-Containers gebruiken ook de kern van het besturingssysteem dat al draait, waardoor je voor elke applicatie geen apart besturingssysteem nodig hebt. Daardoor werken je apps sneller en bespaar je op server- en licentiekosten.
+Docker is vooral bekend voor zijn containers ze bestaan al 10 jaar maar Docker heeft het industriestandaart ervan gecreërd. Docker containers zijn ook heel makkelijk te gebruiken waardoor ze zeer geliefd zijn.
+Veiligheid speelt ook een grote rol in waarom Docker veel gebruikt wordt, zo worden aplicaties automatish geïsoleerd.
+Containers gebruiken ook de kern van het besturingssysteem dat al draait, waardoor je voor elke applicatie geen apart besturingssysteem nodig hebt, daardoor werken je apps sneller en bespaar je op server- en licentiekosten.
 
 # Instalatie instructies 2.0
 In deze instructiegids vindt je de volledige instructies voor het installeren van Docker.
