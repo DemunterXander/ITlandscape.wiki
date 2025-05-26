@@ -21,7 +21,7 @@ Open vscode of kladblok en maak een yml bestand.
 ![image](https://github.com/user-attachments/assets/764baf96-7774-490c-a4a2-73c3a90fc319)
 
 # 2.4 En schrijf de code voor de WordPress
-![image](https://github.com/user-attachments/assets/d87c7b96-6a21-4cd5-a54e-545bfab78136)
+![image](https://github.com/user-attachments/assets/89c716cf-66b9-4722-b1fe-6729a2cf74da)
 
 # 2.5 Betekenis code
 version: '3.1'
