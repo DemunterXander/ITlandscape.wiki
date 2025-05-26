@@ -7,8 +7,11 @@ WordPress maakt gebruik van de Gutenberg-editor deze editor zorgt voor de opmaak
 De achterliggende programmeertalen zijn PHP de hoofdtaal, MySQL voor de database, HTML CSS JS voor de opmaak.
 Er zijn ook nog een aantal websites die WordPress gebruiken zo gebruikt The New Yorker en Mercedes-Benz en nog vele andere merken WordPress.
 
-# 1.1 Opstart instructies cms
+# 2.1 Opstart instructies cms
 
-## 1.2 Map aanmaken
+## 2.2 Map aanmaken
 Start met je command prompt te openen en ga met cd naar de juiste map waar je je project wilt zetten.
+Maak dan een mapje aan waar je project in komt te staan.
+Navigeer daarna naar die map met cd.
 
+![image](https://github.com/user-attachments/assets/a787253e-765e-4344-a784-cae15beaa8b2)
