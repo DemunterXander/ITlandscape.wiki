@@ -15,3 +15,14 @@ Maak dan een mapje aan waar je project in komt te staan.
 Navigeer daarna naar die map met cd.
 
 ![image](https://github.com/user-attachments/assets/a787253e-765e-4344-a784-cae15beaa8b2)
+
+# 2.3 Maak een yml bestand aan.
+Open vscode of kladblok en maak een yml bestand.
+![image](https://github.com/user-attachments/assets/764baf96-7774-490c-a4a2-73c3a90fc319)
+
+# 2.4 En schrijf de code voor de WordPress
+![image](https://github.com/user-attachments/assets/d87c7b96-6a21-4cd5-a54e-545bfab78136)
+
+# 2.5 Betekenis code
+
+
