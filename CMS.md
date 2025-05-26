@@ -24,5 +24,36 @@ Open vscode of kladblok en maak een yml bestand.
 ![image](https://github.com/user-attachments/assets/d87c7b96-6a21-4cd5-a54e-545bfab78136)
 
 # 2.5 Betekenis code
+version: '3.1'
+Geeft aan welke van docker het is.
+
+ wordpress:
+    image: wordpress G
+Gebruikt de docker software en laat deze in je container draaien
+
+    ports:
+      - 8000:80
+Geeft de poort weer van de site
+
+environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: Xander
+      WORDPRESS_DB_PASSWORD: Test
+      WORDPRESS_DB_NAME: TEST
+De Host laat de container verbinden met de database.
+De user/password/name zijn de inloggegevens en de naam van de database
+
+  db:
+    image: mysql:5.7
+Gebruikt de juiste versie van de sql
+
+volumes:
+  wordpress_data:
+  db_data:
+maakt named volumes aan voor de websitebestanden en de databestanden
+
+
+![image](https://github.com/user-attachments/assets/6e25e621-521c-4f3f-aa7a-8e3b95efee52)
+
 
 
