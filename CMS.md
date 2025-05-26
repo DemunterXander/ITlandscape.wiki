@@ -53,6 +53,9 @@ volumes:
 maakt named volumes aan voor de websitebestanden en de databestanden
 
 
+
+# 2.6 Containers laten draaien
+Run dit commando docker-compose up -d voor de containers te laten draaien.
 ![image](https://github.com/user-attachments/assets/6e25e621-521c-4f3f-aa7a-8e3b95efee52)
 
 
