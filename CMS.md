@@ -79,6 +79,6 @@ Na ingelogd te zijn kom je normaal gezien op deze pagina uit en heb je WordPress
 
 
 # 2.11 Bronnen voor het starten van de cms
-## https://hub.docker.com/_/wordpress
-## https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose
+ 1. https://hub.docker.com/_/wordpress
+ 2. https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose
 
