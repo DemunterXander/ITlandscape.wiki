@@ -59,4 +59,16 @@ Run dit commando docker-compose up -d voor de containers te laten draaien.
 ![image](https://github.com/user-attachments/assets/6e25e621-521c-4f3f-aa7a-8e3b95efee52)
 
 
+# 2.7 Checken of de container draait
+Open Docker desktop en zoek naar de container hij zou aan moeten staan zie foto.
+![image](https://github.com/user-attachments/assets/6411bc6d-8c48-430f-b590-ebcad7baba07)
+
+# 2.8 WordPress openen 
+Surf nu naar deze link http://localhost:8000 en dan zou je het startscherm van WordPress moeten zien.
+Kies ook al de juiste taal
+![image](https://github.com/user-attachments/assets/079b619d-3f92-4bc3-9106-2982c7fd3115)
+
+
+
+
 
