@@ -78,7 +78,7 @@ Na ingelogd te zijn kom je normaal gezien op deze pagina uit en heb je WordPress
 ![image](https://github.com/user-attachments/assets/b452ed39-034a-4b77-b3db-c39d05ca2f0e)
 
 
-# 2.11 Bronnen voor het starten van de cms
+# 2.11 Bronnen cms
  1. https://hub.docker.com/_/wordpress
  2. https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose
 
