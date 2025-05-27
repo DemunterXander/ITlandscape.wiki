@@ -104,8 +104,12 @@ Hover over de CV builder Saas die je net gedownload hebt
 Druk daarna op de pagina en de cv builder gaat automatish open
 ![image](https://github.com/user-attachments/assets/f71e9a3c-0134-48cd-9684-e01bbfeee6d5)
 
-Klik op create your cv
+Klik op create your cv en maak daarna een account aan of log in
 ![image](https://github.com/user-attachments/assets/fa14bb5c-de1b-4cfd-9691-ee53f556f116)
+
+Hier kan je je cv nu aanpassen en template kiezen.
+![image](https://github.com/user-attachments/assets/9eae3adb-43b5-4a4d-a030-5e7bbd425f5e)
+
 
 
 
