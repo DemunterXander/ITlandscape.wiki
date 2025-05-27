@@ -82,3 +82,22 @@ Na ingelogd te zijn kom je normaal gezien op deze pagina uit en heb je WordPress
  1. https://hub.docker.com/_/wordpress
  2. https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose
 
+
+# CV pagina 
+
+## Page aanmaken
+Op de startpagina van WordPress druk je op pages
+![image](https://github.com/user-attachments/assets/b52714c9-b478-4623-939e-d4fe8f566219)
+
+Klik op add page
+![image](https://github.com/user-attachments/assets/9d3a1833-b18f-4187-940f-0c9655af0e50)
+
+Hier kan je nu je CV beginnen maken
+![image](https://github.com/user-attachments/assets/412f76d1-4612-4be2-beab-416263f36785)
+
+# Resultaat
+![image](https://github.com/user-attachments/assets/1f402bfa-3bc8-43f0-8f9c-0542ee52cae6)
+
+
+
+
