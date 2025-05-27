@@ -16,14 +16,14 @@ Navigeer daarna naar die map met cd.
 
 ![image](https://github.com/user-attachments/assets/a787253e-765e-4344-a784-cae15beaa8b2)
 
-# 2.3 Maak een yml bestand aan.
+##  2.3 Maak een yml bestand aan.
 Open vscode of kladblok en maak een yml bestand.
 ![image](https://github.com/user-attachments/assets/764baf96-7774-490c-a4a2-73c3a90fc319)
 
-# 2.4 En schrijf de code voor de WordPress
+##  2.4 En schrijf de code voor de WordPress
 ![image](https://github.com/user-attachments/assets/89c716cf-66b9-4722-b1fe-6729a2cf74da)
 
-# 2.5 Betekenis code
+##  2.5 Betekenis code
 version: '3.1'
 Geeft aan welke van docker het is.
 
@@ -59,24 +59,26 @@ Run dit commando docker-compose up -d voor de containers te laten draaien.
 ![image](https://github.com/user-attachments/assets/6e25e621-521c-4f3f-aa7a-8e3b95efee52)
 
 
-# 2.7 Checken of de container draait
+##  2.7 Checken of de container draait
 Open Docker desktop en zoek naar de container hij zou aan moeten staan zie foto.
 ![image](https://github.com/user-attachments/assets/6411bc6d-8c48-430f-b590-ebcad7baba07)
 
-# 2.8 WordPress openen 
+##  2.8 WordPress openen 
 Surf nu naar deze link http://localhost:8000 en dan zou je het startscherm van WordPress moeten zien.
 Kies ook al de juiste taal
 ![image](https://github.com/user-attachments/assets/079b619d-3f92-4bc3-9106-2982c7fd3115)
 
-# 2.9 Installatie van WordPress
+##  2.9 Installatie van WordPress
 Vul al je gegeven in die je moet ingeven op de pagina en klik daarna op Install WordPress.
 ![image](https://github.com/user-attachments/assets/463da03a-dc32-4bd2-93e5-e3cb27e458eb)
 
 
-# 2.10 Klaar!
+##  2.10 Klaar!
 Na ingelogd te zijn kom je normaal gezien op deze pagina uit en heb je WordPress succesvol geinstalleerd
 ![image](https://github.com/user-attachments/assets/b452ed39-034a-4b77-b3db-c39d05ca2f0e)
 
 
-
+# 2.11 Bronnen voor het starten van de cms
+## https://hub.docker.com/_/wordpress
+## https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose
 
