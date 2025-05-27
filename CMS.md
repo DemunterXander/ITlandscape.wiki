@@ -85,15 +85,36 @@ Na ingelogd te zijn kom je normaal gezien op deze pagina uit en heb je WordPress
 
 # CV pagina 
 
-## Page aanmaken
-Op de startpagina van WordPress druk je op pages
-![image](https://github.com/user-attachments/assets/b52714c9-b478-4623-939e-d4fe8f566219)
+## Plug-ins
+Voor de cv pagina gebruik ik een plugin in deze handleiding zie je hoe dat je de plugin moet gebruiken.
 
-Klik op add page
-![image](https://github.com/user-attachments/assets/9d3a1833-b18f-4187-940f-0c9655af0e50)
+Open je WordPress op de localhost en ga naar plugins daarna naar add plugin.
+![image](https://github.com/user-attachments/assets/768986ac-bc49-44c2-979d-6d71cc547730)
 
-Hier kan je nu je CV beginnen maken
-![image](https://github.com/user-attachments/assets/412f76d1-4612-4be2-beab-416263f36785)
+## Plug-in activeren
+
+Zoek in de zoekbalk naar "cv builder" en klik op install of activate bij de plug-in aaangeduidt op de foto.
+![image](https://github.com/user-attachments/assets/f7e66098-85c0-4d1c-bb73-868ade0ec101)
+
+
+## Openen CV BUILDER
+Hover over de CV builder Saas die je net gedownload hebt
+![image](https://github.com/user-attachments/assets/5769b1a0-7312-4f6c-925a-dc0444b150dc)
+
+Druk daarna op de pagina en de cv builder gaat automatish open
+![image](https://github.com/user-attachments/assets/f71e9a3c-0134-48cd-9684-e01bbfeee6d5)
+
+Klik op create your cv
+![image](https://github.com/user-attachments/assets/fa14bb5c-de1b-4cfd-9691-ee53f556f116)
+
+
+
+
+
+
+
+
+
 
 # Resultaat
 ![image](https://github.com/user-attachments/assets/1f402bfa-3bc8-43f0-8f9c-0542ee52cae6)
