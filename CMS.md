@@ -68,6 +68,14 @@ Surf nu naar deze link http://localhost:8000 en dan zou je het startscherm van W
 Kies ook al de juiste taal
 ![image](https://github.com/user-attachments/assets/079b619d-3f92-4bc3-9106-2982c7fd3115)
 
+# 2.9 Installatie van WordPress
+Vul al je gegeven in die je moet ingeven op de pagina en klik daarna op Install WordPress.
+![image](https://github.com/user-attachments/assets/463da03a-dc32-4bd2-93e5-e3cb27e458eb)
+
+
+# 2.10 Klaar!
+Na ingelogd te zijn kom je normaal gezien op deze pagina uit en heb je WordPress succesvol geinstalleerd
+![image](https://github.com/user-attachments/assets/b452ed39-034a-4b77-b3db-c39d05ca2f0e)
 
 
 
