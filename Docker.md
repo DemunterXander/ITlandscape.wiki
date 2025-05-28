@@ -111,6 +111,8 @@ Laat alle containers zien ook degene die niet actief zijn
 Een Dockerfile is een bestand met allemaal instructies die Docker gebruikt om een Docker image te maken.
 Dockerimage is een softwarepakket om applicaties op te draaien, Docker file wordt dus gebruikt om deze images op te bouwen.
 
+## 4.3 Voorbeeld Dockerfile
+
 
 
 
