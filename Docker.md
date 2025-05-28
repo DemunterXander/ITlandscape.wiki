@@ -137,6 +137,22 @@ Geeft de poort aan waar de container draait.
 Wordt gebruikt als de container start start de app met het npm commando
 
 
+# Docker Compose
+
+## Voorbeeld docker compose
+version: '3.1' Geeft aan welke van docker het is.
+
+wordpress: image: wordpress G Gebruikt de docker software en laat deze in je container draaien
+
+ports:
+  - 8000:80
+Geeft de poort weer van de site
+
+environment: WORDPRESS_DB_HOST: db WORDPRESS_DB_USER: Xander WORDPRESS_DB_PASSWORD: Test WORDPRESS_DB_NAME: TEST De Host laat de container verbinden met de database. De user/password/name zijn de inloggegevens en de naam van de database
+
+db: image: mysql:5.7 Gebruikt de juiste versie van de sql
+
+volumes: wordpress_data: db_data: maakt named volumes aan voor de websitebestanden en de databestanden
 
 
 
