@@ -139,6 +139,10 @@ Wordt gebruikt als de container start start de app met het npm commando
 
 # Docker Compose
 
+## Wat is Docker compose
+Docker compose wordt gebruikt om meerdere containers samen in 1 applicatie te beheren.
+Het laat je meerdere containers tegelijkertijd starten voor bv een database.
+
 ## Voorbeeld docker compose
 ![image](https://github.com/user-attachments/assets/2fec34b0-2f0d-439f-a8df-f76518f28518)
 
