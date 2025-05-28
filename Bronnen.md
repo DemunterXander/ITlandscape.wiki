@@ -3,5 +3,5 @@
 bronnen gebruikt: Kinsta
 https://kinsta.com/nl/kennisbank/wat-is-docker/
 
-## 4.2
+## 4.3
 voor thema 4.2 heb ik deze bron gebruikt voor een vb docker file op te stellen: https://hub.docker.com/_/node
