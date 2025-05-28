@@ -113,6 +113,28 @@ Dockerimage is een softwarepakket om applicaties op te draaien, Docker file word
 
 ## 4.3 Voorbeeld Dockerfile
 
+![image](https://github.com/user-attachments/assets/ad8d407d-a065-47e0-8366-315524ee27a0)
+
+### FROM node:18-alpine
+Start een basisimage op die node.js bevat gebasseert op alpine. Dit is de omgeving waar je app gaat draaien.
+
+### WORKDIR /usr/src/app
+Dit zet de workdirectory in de container. Workdirectory is een map waar alle commandos binnen worden uitgevoerd
+
+### COPY package*.json ./
+Zet alle package.json bestanden over naar de werkdirectory
+
+### RUN npm install
+Installeerd alle npm dependencies
+
+### COPY . .
+Kopieerd de rest naar de workdirectory.
+
+### EXPOSE 3000
+Geeft de poort aan waar de container draait.
+
+### CMD ["npm", "start"]
+Wordt gebruikt als de container start start de app met het npm commando
 
 
 
