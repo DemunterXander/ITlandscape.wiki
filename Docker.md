@@ -140,6 +140,8 @@ Wordt gebruikt als de container start start de app met het npm commando
 # Docker Compose
 
 ## Voorbeeld docker compose
+![image](https://github.com/user-attachments/assets/2fec34b0-2f0d-439f-a8df-f76518f28518)
+
 version: '3.1' Geeft aan welke van docker het is.
 
 wordpress: image: wordpress G Gebruikt de docker software en laat deze in je container draaien
