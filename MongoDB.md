@@ -22,6 +22,21 @@ Nu je bestand is aangemaakt kan je onderstaande code erin plakken.
 Bron: https://hub.docker.com/_/mongo
 ![image](https://github.com/user-attachments/assets/2ed521b4-de5b-49ac-b241-1bdf55a4f4ad)
 
+## MongoDB opstarten
+Start MongoDB op door dit commando: docker compose up -d uit te voeren in je command prompt
+![image](https://github.com/user-attachments/assets/2159e8a9-a188-4498-83b0-dd846f8eb86d)
+
+Open nu je localhost http://localhost:8081 en als je op dit scherm komt heb je MondoDB succesvol geinstalleerd.
+![image](https://github.com/user-attachments/assets/92d324ca-a0c3-4276-8d94-f143c0f4ea08)
+
+
+
+## Foutcodes
+Als je MongoDB niet opstart kan je altijd deze tips uitvoeren
+1. Check of je Docker desktop openstaat
+2. In het yml betsand staat er helemaal van boven een versie deze mag eventueel weg moest het bestand niet werken.
+3. Werk heel de installatie van het begin tot einde in dezelfde command prompt
+
 
 
 
