@@ -46,8 +46,16 @@ Als je MongoDB niet opstart kan je altijd deze tips uitvoeren
 6. Container verwijderen: docker rm mongo
 
 # 3.1  Beheer
+## Backups maken
+In MongoDB kan je backups maken van je database met commands die heel je database in een map in de container zetten.
 
+-docker exec mongo mongodump --out /data/backup
 
+Deze command maakt een nieuwe map in de container en transporteert de hele mongo data erin
+
+-docker cp mongo:/data/backup ./backup
+
+Maakt een map op je computer zelf en zet daar de backup in.
 
 
 
