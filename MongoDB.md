@@ -45,10 +45,7 @@ Als je MongoDB niet opstart kan je altijd deze tips uitvoeren
 5. Container herstarten: docker restart mongo
 6. Container verwijderen: docker rm mongo
 
-# 2.7 Mongo express installatiegids
-We beginnen met een paar lijnen code toe te voegen aan ons vorige yml bestand.
-bron: https://gist.github.com/adamelliotfields/cd49f056deab05250876286d7657dc4b?utm
-![image](https://github.com/user-attachments/assets/588e8c76-513b-4b1a-a7ee-cc15eb16d3be)
+# 3.1  Beheer
 
 
 
