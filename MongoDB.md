@@ -57,6 +57,23 @@ Deze command maakt een nieuwe map in de container en transporteert de hele mongo
 
 Maakt een map op je computer zelf en zet daar de backup in.
 
+# 3.2 Persistente opslag met Docker Volumes
+
+Voeg dit toe aan je docker compose
+![image](https://github.com/user-attachments/assets/4b168f11-d6b6-4264-8ae3-0acca9e24c15)
+
+Open nu je terminal en typ dit command om het compose bestand op te starten 
+
+docker compose up -d
+![image](https://github.com/user-attachments/assets/c42db5f0-2241-4e3e-8bea-553b39bb2bbe)
+
+Voor te kijken waar hte volume op je pc staat gebruik je 
+
+docker volume inspect mongodb_data
+
+
+
+
 
 
 
