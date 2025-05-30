@@ -9,3 +9,8 @@ voor thema 4.2 heb ik deze bron gebruikt voor een vb docker file op te stellen: 
 # bronnen MongoDB
 ## bron voor inleiding 
 https://www.mongodb.com/solutions/use-cases
+
+# Bronnen puntje 1 CI/CD
+https://www.redhat.com/en/topics/devops/what-is-ci-cd
+
+https://docs.github.com/en/actions/automating-builds-and-tests/about-continuous-integration
