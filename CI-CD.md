@@ -21,6 +21,9 @@ CD wordt soms ook opgesplitst in 2 delen zo heb je
 3.Snellere feedback voor de ontwikkelaars (Meteen zien of je code fouten heeft)
 4.Sneller ontwikkelen (Elke wijziging wordt direct gedeployed)
 
+# Deel 1 CI/CD
+
+
 
 
 
