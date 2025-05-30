@@ -23,6 +23,13 @@ CD wordt soms ook opgesplitst in 2 delen zo heb je
 
 # Deel 1 CI/CD
 
+## Github bestand
+Begin met bij de code te gaan kijken naar de knop create file en druk erop.
+![image](https://github.com/user-attachments/assets/2e7099e5-aa1f-4973-bac2-87db5819ff9f)
+
+
+
+
 
 
 
