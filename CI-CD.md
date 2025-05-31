@@ -49,6 +49,10 @@ Klik nu een random bestand aan en pas iets kleins aan en commit het
 Na het committen ga je naar actions
 ![image](https://github.com/user-attachments/assets/794b9f85-66d3-4a85-9cca-78aa80d390da)
 
+In Je action map is je workflow nu normaal aan het runnen dit zie je aan het groene vinkje.
+![image](https://github.com/user-attachments/assets/343e7f2d-61e1-4944-aca0-28107a984e6f)
+
+
 
 
 
