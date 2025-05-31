@@ -27,6 +27,31 @@ CD wordt soms ook opgesplitst in 2 delen zo heb je
 Begin met bij de code te gaan kijken naar de knop create file en druk erop.
 ![image](https://github.com/user-attachments/assets/2e7099e5-aa1f-4973-bac2-87db5819ff9f)
 
+geef je bestand een naam en maak een js bestand voor de server
+![image](https://github.com/user-attachments/assets/ee72b4de-6d3f-4a4d-9162-00e0bc9a1cf7)
+
+
+Maak een nieuw bestand aan package.json
+![image](https://github.com/user-attachments/assets/873f0cfb-b3f4-41f8-bfc0-90e8631c3c19)
+
+
+Maak nu een Docker File aan met dit erin.
+![image](https://github.com/user-attachments/assets/1eb46b7e-43f2-4921-bdd8-2391ff07ee2c)
+
+
+Maak nu een nieuwe naam met deze naam docker-publish.yml 
+![image](https://github.com/user-attachments/assets/b2de56a1-3021-4a02-82fb-f7aacf43c18a)
+
+Klik nu een random bestand aan en pas iets kleins aan en commit het 
+![image](https://github.com/user-attachments/assets/3af83fcc-b768-4a39-9811-c54216396204)
+![image](https://github.com/user-attachments/assets/e6cb3305-353d-4d02-8377-e874b046fd3e)
+
+Na het committen ga je naar actions
+![image](https://github.com/user-attachments/assets/794b9f85-66d3-4a85-9cca-78aa80d390da)
+
+
+
+
 
 
 
