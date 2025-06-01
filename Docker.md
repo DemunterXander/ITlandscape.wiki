@@ -92,6 +92,32 @@ Maakt een nieuwe docker container aan.
 Hier zie je de container die je aangemaakt hebt.
 ![image](https://github.com/user-attachments/assets/41b7930b-a2e6-48b5-a520-aa63abeb8d36)
 
+## Docker run hello-world
+Kijkt of Docker correct is geinstalleerd 
+![image](https://github.com/user-attachments/assets/4ea75918-d5ca-47ff-98e8-8b09923b1ffc)
+
+## docker run -dp 80:80 docker/getting-started
+start een docker-tutorial in een nieuwe container.
+
+![image](https://github.com/user-attachments/assets/803b3fd7-4793-49be-b6b3-5313c2c0e4ae)
+![image](https://github.com/user-attachments/assets/fc55cd58-9a90-4cba-b629-de7527c3a89f)
+
+
+## docker images
+Toont een lijst van alle gedownloade images op je systeem
+![image](https://github.com/user-attachments/assets/6a085c78-3772-4b24-af0e-b28cdc654960)
+
+## docker stop <container_id>
+Vul in het rode vak de naam van je container in, door de naam daar in te geven stopt de contaziner met runnen
+![image](https://github.com/user-attachments/assets/baa9a6aa-9dd9-4ed3-946b-ed045823482d)
+
+# docker rm <container_id>
+Verwijderd een niet actieve container van je systeem
+![image](https://github.com/user-attachments/assets/6d198a5d-9693-47be-99e5-c5a744e92b73)
+
+
+
+
 ## Docker ps
 Met dit commando kun je zien welke containers er draaien in jouw docker 
 
