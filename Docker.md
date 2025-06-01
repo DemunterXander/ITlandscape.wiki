@@ -14,7 +14,9 @@ Veiligheid speelt ook een grote rol in waarom Docker veel gebruikt wordt, zo wor
 Containers gebruiken ook de kern van het besturingssysteem dat al draait, waardoor je voor elke applicatie geen apart besturingssysteem nodig hebt, daardoor werken je apps sneller en bespaar je op server- en licentiekosten.
 
 ## Historie van Docker
-
+Docker werdt in 2013 opgericht door het bedrijf Dotcloud.
+Het bedrijf bouwde voort op bestaande containers van Linux en maakte ze veel gebruiksvriendelijker.
+Sinds dan is docker 1 van de meest belangrijke tools in softwareontwikkeling.
 
 # Instalatie instructies 2.0
 In deze instructiegids vindt je de volledige instructies voor het installeren van Docker.
