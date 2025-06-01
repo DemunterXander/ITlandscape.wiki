@@ -13,6 +13,9 @@ Docker is vooral bekend voor zijn containers ze bestaan al 10 jaar maar Docker h
 Veiligheid speelt ook een grote rol in waarom Docker veel gebruikt wordt, zo worden aplicaties automatish geïsoleerd.
 Containers gebruiken ook de kern van het besturingssysteem dat al draait, waardoor je voor elke applicatie geen apart besturingssysteem nodig hebt, daardoor werken je apps sneller en bespaar je op server- en licentiekosten.
 
+## Historie van Docker
+
+
 # Instalatie instructies 2.0
 In deze instructiegids vindt je de volledige instructies voor het installeren van Docker.
 Veel succes!
