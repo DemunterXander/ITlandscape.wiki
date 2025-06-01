@@ -1,4 +1,5 @@
-Welcome to the ITlandscape wiki!
+Welkom bij mijn ITlandscape wiki!
+Hieronder vindt je alle besproken thema's en tutorials.
 
 [Bronnen](Bronnen)
 
