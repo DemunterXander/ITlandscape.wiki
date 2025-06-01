@@ -2,6 +2,8 @@
 ## 1.1 / 1.2 / 1.2
 bronnen gebruikt: Kinsta
 
+https://en.wikipedia.org/wiki/Docker_(software)
+
 https://kinsta.com/nl/kennisbank/wat-is-docker/
 
 ## 4.3
