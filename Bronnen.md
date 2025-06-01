@@ -11,6 +11,10 @@ voor thema 4.2 heb ik deze bron gebruikt voor een vb docker file op te stellen:
 
  https://hub.docker.com/_/node
 
+# bronnen cms
+1. https://hub.docker.com/_/wordpress
+2. https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose
+
 # bronnen MongoDB
 ## bron voor inleiding 
 
