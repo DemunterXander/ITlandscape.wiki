@@ -1,5 +1,4 @@
 # Gebruikte bronnen voor Docker
-## 1.1 / 1.2 / 1.2
 bronnen gebruikt: Kinsta
 
 1. https://en.wikipedia.org/wiki/Docker_(software)
