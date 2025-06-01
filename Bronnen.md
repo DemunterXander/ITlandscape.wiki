@@ -15,6 +15,19 @@ voor thema 4.2 heb ik deze bron gebruikt voor een vb docker file op te stellen:
 https://www.mongodb.com/solutions/use-cases
 
 # Bronnen puntje 1 CI/CD
+.js bestand bron voor de code
+
+https://expressjs.com/en/starter/hello-world.html
+
+Dcokerfile bron voorbeeld
+
+https://docs.docker.com/get-started/workshop/02_our_app/
+
+Bron voor package.json
+
+https://www.geeksforgeeks.org/node-js-package-json/
+
+# Bronnen puntje 2 CI/CD
 https://www.redhat.com/en/topics/devops/what-is-ci-cd
 
 https://docs.github.com/en/actions/automating-builds-and-tests/about-continuous-integration
